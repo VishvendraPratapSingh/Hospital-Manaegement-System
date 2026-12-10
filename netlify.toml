@@ -1,0 +1,16 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Both apps are single-page React apps, so their client-side routes need to
+# fall back to the right index.html. These replace the per-app netlify.toml
+# files, which Netlify doesn't read when building from the repository root.
+[[redirects]]
+  from = "/admin/*"
+  to = "/admin/index.html"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
