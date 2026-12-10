@@ -1,0 +1,10 @@
+{
+  "name": "hms-mern-unified",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npm install --prefix backend && npm install --prefix frontend && npm run build --prefix frontend && npm install --prefix dashboard && npm run build --prefix dashboard && node scripts/copy-dist.mjs",
+    "start": "npm start --prefix backend"
+  }
+}
